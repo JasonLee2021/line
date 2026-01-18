@@ -1,14 +1,6 @@
-# 🌟 星跃短链接系统
+# 🌟 短链接系统
 
 <div align="center">
-
-![星跃短链接系统](https://img.shields.io/badge/星跃短链接系统-v2.0-blue.svg)
-![PHP](https://img.shields.io/badge/PHP-7.2%2B-green.svg)
-![MySQL](https://img.shields.io/badge/MySQL-5.7%2B-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
-
-[演示网站](https://u.xwyue.com) | [在线文档](#) | [更新日志](#更新历史) | [问题反馈](#)
-
 </div>
 
 ## 📖 项目介绍
@@ -280,22 +272,6 @@ location ~ ^/([a-zA-Z0-9]+)$ {
 - 🎨 界面优化
 - 🔧 性能优化
 
-## 📄 许可证
-
-本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
-
-## 🙏 致谢
-
-- 感谢原作者提供的初始版本
-- 感谢所有贡献者的努力
-- 感谢开源社区的支持
-
-## 📞 联系我们
-
-- **项目地址**：https://gitee.com/dcstar001/short-link/
-- **演示网站**：https://u.xwyue.com
-- **问题反馈**：[Issues](https://gitee.com/dcstar001/short-url/issues)
-- **技术支持**：[星跃云](https://www.xwyue.com)
 
 ---
 
